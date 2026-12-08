@@ -1,0 +1,6 @@
+I am continuing the Label Rubani website project (HTML/CSS/vanilla JS, GitHub Pages). I have uploaded the latest project ZIP (rubani-website-final.zip / checkpoint 09).
+1. Extract the ZIP and list every file.
+2. Read HANDOFF.md first, then PROGRESS-LOG.md, then _reference/ORIGINAL-MASTER-PROMPT.txt (authoritative requirements) and DESIGN-SPEC.md.
+3. Inspect all existing HTML/CSS/JS/assets. Preserve and build on existing work; do not rewrite completed parts without a stated reason.
+Current stopping point: ALL NINE PHASES ARE COMPLETE. The website is finished and GitHub-ready. Only the user's photographs are outstanding (added by the user via GitHub, filenames listed in js/image-config.js - see README sections 3, 6, 7).
+Rules: do not invent content, reviews, events or business details; do not generate, download, edit or insert photographs; keep image spaces as placeholders; founder photo spaces stay blank and unlabelled; do not add features or redesign anything. Only make changes the user explicitly asks for, keep the project runnable, update HANDOFF.md, README.md and PROGRESS-LOG.md, regenerate this file, and provide a full-project ZIP after each change.

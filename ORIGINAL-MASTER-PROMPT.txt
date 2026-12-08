@@ -1,0 +1,834 @@
+PROJECT: DESIGN AND DEVELOP A PREMIUM FASHION WEBSITE FOR LABEL RUBANI
+You are acting as a senior UI/UX designer, creative director and experienced frontend developer. Your task is to design and develop a complete, professional, visually distinctive and fully functional website for a women's fashion and lifestyle brand called Label Rubani, based in Panipat, Haryana, India.
+This is a college web development assignment, but the final website must have the visual quality, functionality and attention to detail of a professionally commissioned business website.
+I want you to approach this project with the mindset of a premium fashion-brand designer and developer. Do not produce a generic e-commerce template. The website should have a distinct visual identity, thoughtful layouts, refined typography, beautiful interactions and a cohesive design language.
+Read the entire brief before starting. Do not skip, simplify or omit any requirement.
+
+1. BRAND OVERVIEW AND WEBSITE OBJECTIVES
+Brand: Label Rubani
+Business: Women's fashion and lifestyle store
+Location: Panipat, Haryana, India
+Target audience: Gen Z and young, fashion-conscious women, while retaining appeal to women across generations.
+Primary objectives
+Generate leads and encourage potential customers to contact the store.
+Build brand awareness and establish a distinctive digital identity.
+Showcase the brand's collections, designs and overall aesthetic.
+Build trust through customer testimonials, Google reviews and founder storytelling.
+Encourage customers to visit the physical store or connect through WhatsApp.
+The website is primarily a brand discovery and lead-generation platform, NOT a conventional online shopping website.
+There will be no shopping cart, checkout system, payment gateway or online ordering functionality. Customers should be encouraged to explore collections and make enquiries through WhatsApp or by visiting the store.
+2. DESIGN DIRECTION AND BRAND IDENTITY
+The overall aesthetic should be:
+Minimal
+Premium
+Elegant
+Contemporary
+Editorial
+Feminine without being overly decorative
+Sophisticated without looking old-fashioned
+Visually appealing to Gen Z without sacrificing the brand's luxury positioning.
+Think of a contemporary Indian luxury fashion label with a strong editorial identity.
+Use whitespace generously. Maintain a balanced visual hierarchy. Avoid clutter, unnecessary decorative elements, excessive borders, generic gradients, tacky animations and template-like layouts.
+The website should feel like a cohesive brand experience rather than a collection of unrelated sections.
+2.1 Colour palette
+Use the following colours consistently throughout the website:
+Colour
+Hex code
+Application
+Cream
+#F8E8D8
+Primary background
+Deep Maroon
+#8C1A2B
+Accent colour, highlights, important elements
+Black
+#111111
+Primary typography
+Muted Gold
+#C8A26C
+Subtle decorative details
+
+Cream should be the dominant background colour.
+Maroon should be used strategically for emphasis, interactive elements and important brand details.
+Gold should be used sparingly. It must not overpower the overall aesthetic.
+Do not introduce additional prominent colours without a compelling design reason.
+2.2 Typography
+I have attached three visual references:
+The Rubani logo.
+A screenshot identifying the typeface used for the logo-style typography.
+The typography reference showing the font name Novalux Variable Black.
+The hero typography and section headings should closely match the typography of the Rubani logo.
+Use Novalux Variable Black as the primary display-font reference. If the exact font file is unavailable, identify a visually similar high-contrast editorial serif.
+The hero wordmark should reproduce the logo's distinctive appearance, including its proportions and the maroon circular dot above the final letter.
+For regular body text, select a clean, refined and highly readable complementary font. A restrained sans-serif would work well.
+Typography requirements:
+Use no more than 2–3 font families across the entire website.
+Maintain consistent font usage across all pages.
+Establish a clear hierarchy between display headings, section headings, body text and smaller labels.
+Use appropriate letter spacing and line height.
+Avoid overly decorative fonts for body copy.
+Ensure that Hindi typography used in the Our Story animation complements the main display typography.
+If the supplied logo image is used, preserve its proportions and do not distort it.
+3. GLOBAL WEBSITE EXPERIENCE
+The website must feel polished and cohesive from the moment it opens.
+Implement the following design and interaction principles throughout the website.
+3.1 Scroll-reveal animations
+All major textual content should have scroll-reveal animations.
+Use appropriate variations such as:
+Fade-in.
+Fade-up.
+Subtle staggered text reveals.
+Mask-based text reveals.
+Image reveal animations.
+Section-heading entrance animations.
+Animations should be triggered when elements enter the viewport using Intersection Observer.
+Do not animate everything identically. Choose the animation according to the element, content and visual context.
+3.2 Hover interactions
+Use subtle, premium hover interactions wherever appropriate.
+Examples:
+Navigation links should have refined hover states.
+Collection images should have subtle image scaling or reveal effects.
+Buttons should have smooth background, colour or underline transitions.
+Cards should respond subtly to cursor movement where appropriate.
+Clickable elements should have clear visual feedback.
+3.3 Animation specifications
+Use professional animation principles:
+Define consistent transition durations.
+Use appropriate easing curves.
+Avoid abrupt or unnecessarily dramatic movement.
+Avoid excessive parallax.
+Avoid animations that interfere with reading or navigation.
+Ensure all interactions work on touch devices.
+Respect the user's reduced-motion preference through prefers-reduced-motion.
+Use CSS transitions and keyframes wherever suitable, and vanilla JavaScript only when necessary.
+3.4 Floating WhatsApp button
+Add a persistent floating WhatsApp button in the bottom-right corner of the viewport.
+WhatsApp number: +91 90505 73273
+Requirements:
+Use a recognisable WhatsApp icon.
+Clicking should open a WhatsApp chat with the specified number.
+Use the appropriate wa.me URL format.
+Include a subtle hover animation.
+Ensure it does not obstruct content or other interactive elements.
+Keep it visible across the main website and relevant pages.
+3.5 General usability
+Use smooth scrolling.
+Ensure all internal navigation links work.
+Add appropriate active navigation states.
+Maintain consistent spacing and alignment.
+Use semantic HTML.
+Ensure adequate colour contrast and keyboard accessibility.
+Add appropriate alt text to images.
+Make buttons and links distinguishable from non-interactive elements.
+
+4. WEBSITE STRUCTURE AND NAVIGATION
+The website will contain the following main sections:
+Home
+About Us
+Collection
+Testimonials
+Exhibitions
+Contact Us
+The navigation should be sticky and remain accessible while scrolling.
+Desktop navigation
+Use a horizontal navigation bar positioned at the top.
+The Rubani wordmark should appear on the left, with navigation links arranged horizontally.
+Mobile navigation
+On mobile, implement a vertical navigation arrangement along the left side, as specified in the design brief.
+It must be compact, responsive and easy to operate. Ensure that it does not unnecessarily cover the main content or reduce the usable viewport.
+Implement suitable dropdown behaviour for About Us and Collection.
+
+5. HOME PAGE AND HERO ANIMATION
+This is one of the most important parts of the website.
+I want the opening experience to be memorable and distinctive.
+Initial loading experience
+When a visitor opens the website, the screen should initially display the word:
+Rubani
+The word should appear in the centre of the viewport.
+Use the exact logo-style typography, matching the attached Rubani logo.
+Animation sequence
+The opening animation should work as follows:
+The word Rubani appears in the centre of the screen through a sophisticated typing-style or character-by-character reveal animation.
+The maroon circular dot above the final letter should have its own distinct animation, appearing to be placed into position after the word has formed.
+Beneath the wordmark, display:
+"Curated Fashion and Lifestyle for Her"
+Once the introductory animation is complete, the central wordmark should smoothly transition to the top-left position of the navigation bar.
+The tagline should transition appropriately and should not remain awkwardly positioned after the hero transition.
+The main website should then be revealed.
+The transition from the central logo to the navigation logo is particularly important.
+It should feel like one continuous animation, not like one logo disappearing and another independently appearing.
+Use a shared-element or FLIP-style animation approach if appropriate.
+Ensure that the intro does not replay every time the user navigates between internal sections.
+Hero design
+After the introductory sequence, create an elegant hero area that establishes the brand identity.
+The layout should be visually strong, spacious and editorial.
+Use suitable image placeholders for fashion photography that I can replace later.
+Do not overcrowd the hero with text.
+Reference websites
+Study the following website for inspiration regarding the wordmark, navigation and premium fashion-brand presentation:
+https://www.nishorama.com/
+Study the following website specifically for the way the opening animation blends into the actual website:
+https://madhavbhushan06-creator.github.io/Sambookas-Cafe/
+Pay particular attention to the transition between the introductory branding and the actual navigation.
+
+6. ABOUT US PAGE
+Create an About Us page containing three major sections:
+About Us
+Our Story
+About the Founders
+The About Us navigation item should have two dropdown options:
+Our Story
+About the Founders
+Navigation behaviour:
+Clicking About Us should take the visitor to the main About Us section.
+Clicking Our Story should smoothly scroll to the Our Story section.
+Clicking About the Founders should smoothly scroll to the About the Founders section.
+These should be functional anchor-based navigation links, not decorative dropdowns.
+Use a refined editorial layout with appropriate spacing, typography and image placeholders.
+The three sections should feel visually connected but should have enough distinction to avoid looking repetitive.
+Use the following website copy. Preserve the wording and meaning. Do not rewrite, summarise or remove any paragraphs.
+6.1 ABOUT US
+Rubani is a thoughtfully curated fashion and lifestyle destination celebrating the elegance, individuality and timeless charm of modern women.
+Bringing together the beauty of Indian craftsmanship and contemporary fashion, Rubani offers an exquisite selection of ethnic and fusion wear, carefully chosen for women who appreciate quality, detail and understated elegance.
+Our collection features designer suits, stitched and unstitched ensembles, Indo-Western outfits, dresses and fashion accessories — all thoughtfully curated to complement every occasion and expression of personal style.
+From intimate gatherings and festive celebrations to grand weddings and elegant everyday dressing, every piece at Rubani is selected with an eye for detail, premium quality and effortless sophistication.
+At Rubani, we believe that fashion is more than what you wear; it is an expression of who you are. Our endeavour is to bring together beautiful designs, exceptional quality and timeless aesthetics, making every woman feel confident, graceful and uniquely herself.
+6.2 OUR STORY
+A Story of Love, Grace & Three Generations.
+Every beautiful journey begins with a story. Ours began with the arrival of a little angel
+With the grace and blessings of the Almighty, we were blessed with our little princess, Rubani - a name that reflects beauty, grace and a soulful connection with the divine. Her arrival inspired an idea that gradually blossomed into something much more meaningful: Label Rubani.
+Rooted in the bond of three generations — a grandmother, a mother and a daughter — Rubani celebrates the beauty of womanhood, the strength of relationships and the timeless elegance passed down through generations.
+What began as a mother’s inspiration soon transformed into a vision: to create a fashion destination that brings together tradition, contemporary aesthetics and a love for beautiful dressing.
+And so, in September 2026, Label Rubani came to life.
+Inspired by the little soul who gave the brand its name, Rubani is more than just a fashion label. It is a celebration of love, legacy and individuality - a reflection of the belief that every woman carries her own unique grace and beauty.
+Today, through every carefully curated ensemble and every little detail, we carry forward that very inspiration.
+A little angel. Three generations. One beautiful story.
+This is Rubani.
+Special Our Story animation
+The final word "Rubani" in the sentence "This is Rubani." must receive a special treatment.
+Instead of displaying the word in English, animate its Hindi equivalent:
+रुबानी
+Requirements:
+Use a Hindi/Devanagari font that visually complements the primary display typeface.
+The word should appear through a graceful reveal animation.
+Use Deep Maroon (#8C1A2B) for this word.
+Keep the rest of the text black (#111111).
+The animation should feel intentional, elegant and emotionally connected to the story.
+Do not translate or modify any other content.
+6.3 ABOUT THE FOUNDERS
+Two Generations. One Vision. A Shared Passion for Excellence.
+Behind Label Rubani are two women, Sonal and Reena — a mother-daughter duo, academicians turned women entrepreneurs, united by a shared vision and a passion for creating something meaningful.
+What began as an idea between a mother and daughter soon evolved into Label Rubani — a fashion destination built on thoughtful curation, refined aesthetics and an unwavering commitment to quality.
+Coming from an academic background, both founders bring a research-oriented approach to everything they do. Their journey from academia to entrepreneurship reflects their curiosity, attention to detail and belief in making every choice purposeful. This very philosophy forms the foundation of Rubani - a research-driven luxury fashion label where every collection is thoughtfully explored, carefully selected and curated with intention.
+Driven by creativity, dedication and a deep understanding of customer expectations, Sonal and Reena believe that true luxury lies in the details. From the selection of fabrics and craftsmanship to the overall shopping experience, they strive to maintain exceptional standards at every step.
+For them, customer satisfaction is not just a priority; it is the cornerstone of the brand. Quality is non-negotiable, and compromise has no place in their philosophy.
+Together, they bring the perspective of two generations, combining experience with fresh ideas to create a label that celebrates the evolving style of the modern woman while staying rooted in timeless elegance.
+At Rubani, every detail has a purpose, every collection has a story, and every customer matters.
+With passion as their inspiration and excellence as their standard, Sonal and Reena continue to shape the world of Rubani, one thoughtfully curated collection at a time.
+Founder section design
+Use an elegant editorial layout.
+Provide image placeholders for founder photographs that can be added later.
+Use suitable combinations of text and imagery rather than displaying all the content as one large block.
+The bold sentence in the supplied copy should be visually emphasised.
+
+7. COLLECTION PAGE
+Create a dedicated Collection page.
+This page should showcase the different categories of clothing and accessories available at Rubani.
+The categories must appear in the following exact order:
+Suits
+Stitched
+Unstitched
+Fusion
+Co-ords
+Dresses
+Anarkalis
+Drape Sarees
+Kaftans
+Velvets
+Accessories
+Bags and Potlis
+Collection navigation
+The Collection navigation item should contain a dropdown with all the categories.
+Suits should have two nested subsections: Stitched and Unstitched.
+Accessories should have one subsection: Bags and Potlis.
+Clicking any category should take the visitor to the relevant section on the Collection page.
+Collection gallery design
+Each category should have its own image gallery.
+Use a premium editorial gallery layout, with a mixture of appropriate image sizes and an aesthetically balanced grid.
+Avoid making every image appear as an identical square card.
+Use subtle image hover effects, smooth transitions and appropriate image-reveal animations.
+Each category should be clearly labelled.
+VERY IMPORTANT: EASY IMAGE ADDITION
+I will be adding photographs to the GitHub repository myself after the initial website has been developed.
+I do not want to manually edit HTML every time I add a new photograph.
+Set up the image management system so that photographs can be added using predictable filenames.
+For example:
+Co-ords:
+co-ord1.jpg
+co-ord2.jpg
+co-ord3.jpg
+Fusion:
+fusion1.jpg
+fusion2.jpg
+Dresses:
+dress1.jpg
+dress2.jpg
+Apply the same naming convention to all other categories.
+Create a central JavaScript image configuration file or manifest that makes it extremely easy to add image paths.
+Explain clearly how I can add photographs and update this configuration.
+Use separate image arrays for each category.
+Do not hardcode image paths throughout multiple HTML files.
+Use local relative asset paths.
+Do not rely on automatic folder scanning because GitHub Pages static hosting does not provide directory enumeration.
+If possible, include graceful fallbacks for missing images so broken image icons are never displayed.
+
+8. TESTIMONIALS PAGE/SECTION
+This section should contain two distinct components:
+Google Reviews
+Happy Customers
+8.1 GOOGLE REVIEWS
+Take design inspiration from:
+https://hargunzindia.com/#
+I have attached a screenshot containing Google reviews for Rubani.
+Use the reviews supplied below.
+Do not fabricate additional reviews, customer names, ratings or review text.
+Review 1
+Sonam Ahuja
+★★★★★
+"Stunning styles, gorgeous designs and endless choices 👗 A perfect collection for every occasion. They have a Exclusive collection, extraordinary style!
+Every piece is a masterpiece
+Must visit label by rubani"
+Review 2
+Ishita Ahuja
+★★★★★
+"Loved shopping here..such a beautiful collection with so much variety and the quality is genuinely amazing..A must visit..!"
+Review 3
+Aditi Ahuja
+★★★★★
+"Amazing collection ❤️ they had everything from unstitched suits to designer stitched suits/dresses. Every piece is timeless classic.A must visit store ❤️🧿"
+Design requirements
+Display the reviews in an attractive, premium review layout.
+Include the five-star ratings.
+Include customer names.
+Use a card-based layout or horizontal carousel where appropriate.
+Include subtle hover interactions.
+Make the review section visually consistent with the rest of the website.
+Do not invent Google verification or additional review metadata.
+8.2 HAPPY CUSTOMERS
+Below the Google Reviews section, add a heading:
+Happy Customers
+This section should display photographs of Rubani's customers.
+Use an engaging, visually interesting image-gallery layout.
+Take animation and gallery inspiration from:
+https://rashitaa.github.io/Swadishtam/
+The images should have an elegant animation treatment. Consider staggered entrances, subtle floating or layered arrangements, and refined hover interactions.
+Avoid excessive movement.
+Easy image addition
+I will add the customer photographs later.
+Use the following filename convention:
+testimonials1.jpg
+testimonials2.jpg
+testimonials3.jpg
+testimonials4.jpg
+Continue the numbering convention.
+Create a separate JavaScript image configuration for this gallery so I can add new images easily.
+Do not require manual editing of the gallery HTML for every new image.
+
+9. EXHIBITIONS PAGE/SECTION
+Create a dedicated Exhibitions section.
+This section should showcase photographs from Rubani's exhibitions and events.
+The design should be visually engaging, editorial and consistent with the fashion-brand aesthetic.
+Use a suitable image gallery layout.
+Add subtle image reveal and hover animations.
+I will add the exhibition photographs later through the GitHub repository.
+Create an easy-to-update image configuration with a consistent filename convention, for example:
+exhibition1.jpg
+exhibition2.jpg
+exhibition3.jpg
+exhibition4.jpg
+Make adding additional images straightforward.
+Ensure missing image files do not create broken layouts.
+
+10. CONTACT US SECTION
+Create a dedicated Contact Us section containing:
+Contact numbers
++91 90505 73273
++91 97292 43000
+Both numbers should be clickable using tel: links.
+Instagram
+Instagram handle: @labelrubani
+Make this clickable and link it to:
+https://www.instagram.com/labelrubani/
+Store address
+141/P, Sector 13-17, Huda Market Complex, Near Mitthan Sweets, Panipat, Haryana, 132103
+Store timings
+The store opens at 10:30 AM.
+Display this information wherever relevant, particularly in the Contact Us section and footer.
+Do not invent a closing time.
+Get Directions
+Include a clearly visible button:
+Get Directions
+On clicking it, open Google Maps directions to Rubani's store.
+Use the following verified location link as the destination reference:
+https://www.google.com/maps/place/Rubani/@29.4262991,76.9768674,759m/data=!3m2!1e3!4b1!4m6!3m5!1s0x390ddb650b9b907d:0xa7386d68d560fdd!8m2!3d29.4262991!4d76.9768674!16s%2Fg%2F11zxjhttd4?entry=ttu
+Ideally, use the Google Maps Directions URL format with the store as the destination and the user's current location as the origin, allowing Google Maps to determine the route.
+Do not hardcode a user's location.
+
+11. PURCHASE YOUR FAVOURITES SECTION
+Towards the bottom of the main website, before the founders' banner and footer, create a section with the central heading:
+Purchase Your Favourites
+Below the heading, create three horizontally arranged options on desktop.
+Separate the three options using subtle vertical divider lines.
+The three options are:
+Left: Explore Catalogue
+A clickable element that takes visitors to the Collection page.
+Centre: Reach Out on WhatsApp
+A clickable element that opens a WhatsApp conversation with:
++91 90505 73273
+Right: Visit Our Store
+A clickable element that opens Google Maps directions to the Rubani store.
+Design requirements
+The heading should be centrally aligned.
+All three options should have equal visual importance.
+Use elegant typography and subtle hover effects.
+The three-column arrangement should collapse appropriately on mobile.
+Keep the dividers subtle.
+Do not make this look like three generic website buttons. It should feel like an intentional editorial call-to-action section.
+
+12. WOMAN-OWNED AND OPERATED SECTION
+Immediately below the Purchase Your Favourites section, create a visually striking founders' banner.
+The banner should communicate that Rubani is a woman-owned and operated business.
+Use the following text:
+Woman Owned & Operated
+Meet the Women Behind Rubani
+"Academicians by profession. Entrepreneurs by passion. Curators by choice."
+Background image
+I will provide a photograph of the founders later.
+Create the section with a full-width background-image placeholder.
+Use an appropriate dark or subtle translucent overlay if required to maintain text readability.
+The typography should be elegant, with a clear hierarchy between the three text elements.
+Ensure that the photograph can be replaced easily by adding it to the assets folder and updating one clearly identified path in the configuration.
+Use responsive background positioning so the founders remain visible on mobile screens.
+
+13. FOOTER
+Create a sophisticated footer divided into three vertical columns on desktop.
+There should be NO visible dividing lines between the three columns.
+The footer should have a clean, spacious and balanced layout.
+Column 1: Logo
+Display the Rubani logo.
+Use the supplied logo or an accurately recreated wordmark.
+Keep it proportionate and aligned.
+At the bottom-left of the footer, include:
+© 2026 Rubani. All Rights Reserved.
+Use small, understated typography.
+Column 2: Policies
+Include the following three clickable links:
+Shipping Policy
+Refund Policy
+Privacy Policy
+Each should open its own dedicated page within the website.
+Create these pages inside the /pages folder.
+Each policy page should maintain the same typography, colours, navigation styling and overall visual identity as the main website.
+Include a way to navigate back to the main website.
+Use the exact policy content supplied below.
+Column 3: Contact Us
+Heading:
+Contact Us
+Phone numbers:
+9050573273
+9729243000
+Both numbers should be clickable.
+Instagram:
+@labelrubani
+Make it clickable and link it to:
+https://www.instagram.com/labelrubani/
+Address:
+141/P, Sector 13-17, Huda Market Complex, Near Mitthan Sweets, Panipat, Haryana, 132103
+Store opening time:
+10:30 AM
+Add a clickable Get Directions link or button that opens Google Maps directions to the store.
+Mobile footer
+On mobile, stack the three columns vertically.
+Maintain appropriate spacing, alignment and readability.
+Do not allow the footer to become overcrowded.
+
+14. POLICY PAGES AND EXACT CONTENT
+Create three separate pages:
+/pages/shipping-policy.html
+/pages/refund-policy.html
+/pages/privacy-policy.html
+Use the following content.
+Do not rewrite or omit any policy information.
+14.1 SHIPPING POLICY
+We aim to dispatch all orders promptly and deliver them within the estimated time frame.
+Orders are typically delivered within 30 to 45 business days from the date of order confirmation and/or payment.
+Delivery time may vary depending on your location, the courier service performance, or unforeseen delays.
+Once your order is shipped, you will receive tracking details via email or SMS.
+We are not responsible for delays caused by courier services or force majeure events (e.g., natural disasters, strikes, or government restrictions).
+14.2 REFUND POLICY
+We encourage customers to carefully review the product details, sizing, and colour before placing an order.
+For any queries or concerns regarding a product or your purchase, please feel free to reach out to us. Our team will be happy to assist you.
+14.3 PRIVACY POLICY
+Information We Collect
+Since orders are placed through WhatsApp and not directly through our website, we may collect the following information when you place an order:
+Name
+Phone number
+Delivery address
+Order details
+Email address, if provided
+Payment confirmation details, where applicable
+We do not collect or store card details, UPI PINs or banking passwords.
+How We Use Your Information
+We use your information to:
+Process and confirm orders
+Arrange deliveries and share order updates
+Respond to queries and provide customer support
+Payment Security
+Payments are made separately through the payment methods available. We do not collect or store your card or banking details.
+Sharing of Information
+We do not sell your personal information to anyone. Your details may be shared with delivery partners when required to fulfil your order.
+Any information shared through WhatsApp is also subject to WhatsApp's privacy policy.
+Security Precautions
+We take reasonable steps to keep your personal information safe and prevent unauthorised access or misuse. However, no method of sharing or storing information online is completely secure.
+Data Deletion and Retention
+We keep your information only for as long as necessary to process orders or meet legal requirements.
+If you want your personal information deleted, you can contact us using the details provided on our website. Some information may need to be retained for pending orders or legal reasons.
+Your Rights
+You can contact us to request access to, correction of, or deletion of your personal information.
+Consent
+By sharing your personal information with us through WhatsApp, you agree to its use for the purposes mentioned in this Privacy Policy.
+You may withdraw your consent by contacting us. However, this may affect our ability to process your order.
+Changes to This Privacy Policy
+We may update this Privacy Policy from time to time. We encourage you to check this page for any changes.
+
+15. REFERENCE WEBSITES AND DESIGN INSPIRATION
+Study the following websites carefully before developing the website.
+These references should guide the visual direction, layout, typography, animation and overall user experience.
+Reference 1: Bhawika Sachdeva
+https://bhawikasachdeva.com/
+Study:
+Premium fashion-brand presentation.
+Typography.
+Layout and spacing.
+Image composition.
+Visual hierarchy.
+Overall brand experience.
+Reference 2: Nishorama
+https://www.nishorama.com/
+Study:
+Navigation.
+Logo placement.
+Typography.
+Premium editorial aesthetic.
+Brand presentation.
+Opening experience.
+Reference 3: Sambookas Cafe
+https://madhavbhushan06-creator.github.io/Sambookas-Cafe/
+Study specifically:
+The transition from the opening animation into the main website.
+How the initial branding blends into the actual navigation.
+Reference 4: Hargun's India
+https://hargunzindia.com/#
+Study:
+Google review presentation.
+Testimonial layouts.
+Review card interactions.
+Reference 5: Swadishtam
+https://rashitaa.github.io/Swadishtam/
+Study:
+Customer photograph gallery.
+Image presentation.
+Gallery animations.
+Visual transitions.
+IMPORTANT:
+Do not blindly copy an existing website.
+Use these references to understand the desired quality and specific design approaches, then combine them into a cohesive, original visual identity for Rubani.
+Do not make the website look like a generic template.
+
+16. TECHNICAL REQUIREMENTS
+This is a frontend-only project.
+Use ONLY:
+HTML5
+CSS3
+Vanilla JavaScript
+Strictly DO NOT use:
+React
+Next.js
+JSX
+TypeScript
+Angular
+Vue
+Any other frontend framework
+Any build tools or bundlers.
+The website must run directly as a static website without requiring a framework runtime or build process.
+External font services and lightweight icon libraries may be used if necessary, but avoid unnecessary dependencies.
+16.1 Folder structure
+Organise the project as follows:
+rubani-website/
+│
+├── index.html
+│
+├── pages/
+│   ├── shipping-policy.html
+│   ├── refund-policy.html
+│   └── privacy-policy.html
+│
+├── css/
+│   ├── style.css
+│   ├── responsive.css
+│   └── animations.css
+│
+├── js/
+│   ├── main.js
+│   ├── animations.js
+│   ├── navigation.js
+│   └── image-config.js
+│
+└── assets/
+    │
+    ├── images/
+    │   ├── logo/
+    │   ├── hero/
+    │   ├── collections/
+    │   │   ├── suits-stitched/
+    │   │   ├── suits-unstitched/
+    │   │   ├── fusion/
+    │   │   ├── co-ords/
+    │   │   ├── dresses/
+    │   │   ├── anarkalis/
+    │   │   ├── drape-sarees/
+    │   │   ├── kaftans/
+    │   │   ├── velvets/
+    │   │   └── accessories/
+    │   ├── testimonials/
+    │   ├── exhibitions/
+    │   └── founders/
+    │
+    ├── icons/
+    │
+    └── fonts/
+You may introduce additional files if required, but maintain this overall organisation.
+16.2 HTML requirements
+Use semantic HTML5 elements.
+Keep HTML, CSS and JavaScript separate.
+Use standard HTML links for navigation.
+Use relative asset paths.
+Ensure all internal links work on GitHub Pages.
+Ensure navigation works across the root page and nested policy pages.
+Use correct heading hierarchy.
+Include suitable SEO metadata and page titles.
+16.3 CSS requirements
+Keep all styling in CSS files.
+Use CSS variables for the colour palette and common design values.
+Maintain consistent spacing and typography systems.
+Use responsive CSS layouts.
+Avoid excessive absolute positioning.
+Use CSS Grid and Flexbox appropriately.
+Avoid unnecessarily repetitive styles.
+16.4 JavaScript requirements
+Use vanilla JavaScript for:
+Navigation interactions.
+Dropdown menus.
+Hero animation and logo transition.
+Scroll-triggered animations.
+Image gallery rendering.
+Testimonials.
+Interactive elements.
+Any other necessary functionality.
+Keep JavaScript modular and organised.
+16.5 Image management
+This is particularly important because I will be adding images myself later.
+Implement a central configuration file, preferably:
+/js/image-config.js
+It should contain separate arrays for:
+Collection photographs.
+Testimonial photographs.
+Exhibition photographs.
+Founder photographs.
+Hero photographs.
+For example:
+const collectionImages = {
+    coOrds: [
+        "assets/images/collections/co-ords/co-ord1.jpg",
+        "assets/images/collections/co-ords/co-ord2.jpg"
+    ],
+
+    fusion: [
+        "assets/images/collections/fusion/fusion1.jpg",
+        "assets/images/collections/fusion/fusion2.jpg"
+    ]
+};
+Use this as an example of the intended configuration approach, not as the complete implementation.
+I should be able to add a photograph to the relevant folder and add its filename to the corresponding array without changing the gallery's HTML or CSS.
+Include clear comments explaining how to add images.
+Use consistent filename conventions.
+Handle missing images gracefully.
+16.6 GitHub Pages compatibility
+The final website must be fully deployable through GitHub Pages.
+Therefore:
+No server-side functionality.
+No backend dependencies.
+No environment variables.
+No build step.
+No framework runtime.
+All assets must load using relative paths.
+All pages must work when hosted in a GitHub repository subdirectory.
+Do not use root-relative paths that break repository-based GitHub Pages deployment.
+
+17. RESPONSIVENESS
+The website must be fully responsive.
+Test and optimise for:
+Large desktop screens.
+Standard laptops.
+Tablets.
+Mobile phones.
+Do not simply shrink the desktop layout.
+Reconsider the composition of sections on mobile.
+Pay particular attention to:
+Navigation positioning.
+Logo placement.
+Hero animation.
+Image galleries.
+Collection grids.
+Text alignment.
+Founder banner.
+Three-column Purchase Your Favourites section.
+Footer layout.
+Floating WhatsApp button.
+Make sure all animations and interactive elements remain functional on touch devices.
+
+18. SEO, ACCESSIBILITY AND PERFORMANCE
+Implement basic on-page SEO:
+Appropriate page titles.
+Meta descriptions.
+Semantic headings.
+Descriptive image alt text.
+Appropriate social-sharing metadata.
+Accessibility:
+Keyboard-accessible navigation.
+Visible focus states.
+Appropriate ARIA attributes where needed.
+Sufficient colour contrast.
+Reduced-motion support.
+Accessible dropdown behaviour.
+Performance:
+Optimise image loading.
+Use lazy loading for images below the fold.
+Avoid unnecessarily large animation libraries.
+Avoid layout shifts.
+Use appropriate image dimensions and aspect ratios.
+Avoid loading all gallery images immediately if unnecessary.
+
+19. DEVELOPMENT WORKFLOW — FOLLOW THIS ORDER
+Do NOT immediately generate all the code in one response.
+Work systematically.
+PHASE 1: ANALYSIS
+First, thoroughly analyse the entire brief.
+Identify:
+Website architecture.
+Design requirements.
+Navigation hierarchy.
+All individual sections.
+Interactions.
+Animations.
+Responsive requirements.
+Image management requirements.
+Technical dependencies.
+Study the reference websites if browsing is available.
+Do not claim to have inspected a reference website if you could not access it.
+PHASE 2: DESIGN SPECIFICATION
+Before writing code, produce a detailed design specification.
+Include:
+Overall visual direction.
+Colour system.
+Typography system.
+Navigation layout.
+Hero animation sequence.
+Section-wise layout.
+Image gallery layouts.
+Animation and interaction specifications.
+Desktop and mobile behaviour.
+Page architecture.
+Describe how the different sections will visually connect.
+PHASE 3: PROJECT ARCHITECTURE
+Set up the complete folder and file structure.
+Explain the purpose of every file.
+Make sure all paths are compatible with GitHub Pages.
+PHASE 4: DEVELOPMENT
+Build the website section by section.
+Follow this sequence:
+Global styling and typography.
+Navigation.
+Introductory hero animation.
+Home page.
+About Us.
+Our Story.
+About the Founders.
+Collection page.
+Testimonials.
+Exhibitions.
+Contact Us.
+Purchase Your Favourites.
+Woman-Owned and Operated banner.
+Footer.
+Shipping Policy.
+Refund Policy.
+Privacy Policy.
+Responsive styling.
+Animations and interactions.
+Maintain consistency across all sections.
+Do not move ahead by silently omitting unfinished requirements.
+PHASE 5: TESTING AND DEBUGGING
+After development, thoroughly test the website.
+Check:
+All navigation links.
+Dropdown functionality.
+Logo animation.
+Scroll reveals.
+WhatsApp links.
+Phone links.
+Instagram links.
+Google Maps directions.
+Image galleries.
+Missing image behaviour.
+Policy page navigation.
+Responsive layouts.
+Browser console errors.
+GitHub Pages relative paths.
+Fix all identified issues before declaring the project complete.
+PHASE 6: FINAL HANDOVER
+At the end, provide:
+Complete project folder structure.
+All HTML files.
+All CSS files.
+All JavaScript files.
+Image configuration instructions.
+Instructions for replacing the logo and founder photographs.
+Instructions for adding collection, testimonial and exhibition photographs.
+Instructions for deploying the website through GitHub Pages.
+Make sure the final result is a complete, working and deployable static website.
+
+20. NON-NEGOTIABLE REQUIREMENTS
+Before you start, understand the following:
+Do not omit any section mentioned in this brief.
+Do not change the supplied website copy.
+Do not invent business information, customer reviews, policies or timings.
+Do not introduce unnecessary colours or fonts.
+Do not use generic fashion-store templates.
+Do not make the website excessively decorative.
+Do not sacrifice functionality for aesthetics.
+Do not use React or any other framework.
+Do not create dependencies on a backend.
+Do not hardcode image paths throughout the website.
+Do not leave non-functional buttons or dropdowns.
+Do not claim the website is complete without testing its functionality.
+Maintain the same visual identity throughout every page.
+Prioritise premium typography, whitespace, image presentation and subtle interactions.
+Ensure that the final website is suitable for a real business, not merely a college demonstration.
+THE FINAL CREATIVE DIRECTION:
+Imagine a contemporary Indian luxury fashion label with an editorial digital presence.
+The website should communicate elegance, individuality, craftsmanship, legacy and contemporary femininity.
+It should feel premium at first glance, engaging while scrolling, intuitive to navigate and memorable enough that visitors associate the visual experience with the Rubani brand.
+I want the final result to look thoughtfully art-directed, not AI-generated or template-based.
+Take the time to plan the design properly before coding. Quality, consistency and attention to detail are more important than generating code quickly.
+
